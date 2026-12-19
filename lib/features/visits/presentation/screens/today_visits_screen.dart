@@ -92,14 +92,13 @@ class _TodayVisitsScreenState extends State<TodayVisitsScreen> {
                   controller: _searchController,
                   autofocus: true,
                   textInputAction: TextInputAction.search,
+                  textAlignVertical: TextAlignVertical.center,
                   decoration: InputDecoration(
                     hintText: 'Search by shop name…',
                     border: InputBorder.none,
                     enabledBorder: InputBorder.none,
                     focusedBorder: InputBorder.none,
                     filled: false,
-                    isDense: true,
-                    contentPadding: EdgeInsets.zero,
                     suffixIcon: _searchQuery.isNotEmpty
                         ? IconButton(
                             icon: const Icon(Icons.close, size: 20),
