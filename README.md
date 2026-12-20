@@ -13,6 +13,21 @@ An offline-first Flutter application for field sales agents to log shop visits, 
 | ![Search](screenshots/Screenshot_20261219_134254.jpg) | ![Simulate network failure](screenshots/Screenshot_20261219_134314.jpg) |
 
 ---
+## 🎥 App Demo Video
+
+Watch the complete demo of the **Field Visit Tracker** application:
+
+[▶️ Click Here to Watch the App Demo](https://drive.google.com/file/d/1I-859uIQ7tF7VWHiFSpsySQxIbm8rtkD/view?usp=drivesdk)
+
+### The demo covers:
+
+- Adding, editing, and deleting visits.
+- Date-wise visit history and search functionality.
+- Background synchronization and sync status.
+- Simulated network failures and retry mechanism.
+- CSV export functionality.
+- Dark mode and light mode.
+---
 
 ## Features
 
